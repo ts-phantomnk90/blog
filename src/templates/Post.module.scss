@@ -2,6 +2,10 @@
 @import 'mixins';
 
 .hentry {
+    @include divider;
+
+    margin-top: 0;
+    margin-bottom: 0;
     padding-top: $spacer * 2;
     padding-bottom: $spacer * 2;
     width: 100%;
@@ -40,11 +44,4 @@
     img {
         border-radius: 0;
     }
-}
-
-// Post Content
-/////////////////////////////////////
-
-.hentry__lead {
-    @include lead();
 }
