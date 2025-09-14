@@ -1,5 +1,5 @@
 import { useStore } from '@nanostores/react'
-import { $txHash } from '@/features/Web3/stores'
+import { $txHash } from '@/features/web3/stores'
 import { Preview } from '../Preview'
 import { Success } from '../Success'
 

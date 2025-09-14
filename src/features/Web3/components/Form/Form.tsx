@@ -7,7 +7,7 @@ import {
   $isInitSend,
   $selectedToken,
   $setAmount
-} from '@/features/Web3/stores'
+} from '@/features/web3/stores'
 import { InputGroup } from '../Input'
 import { RainbowKit } from '../RainbowKit/RainbowKit'
 import { Send } from '../Send'

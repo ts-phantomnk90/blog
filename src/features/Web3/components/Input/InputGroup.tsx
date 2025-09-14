@@ -6,7 +6,7 @@ import {
   $isInitSend,
   $selectedToken,
   $setAmount
-} from '@/features/Web3/stores'
+} from '@/features/web3/stores'
 import { Conversion } from '../Conversion'
 import { TokenSelect } from '../TokenSelect'
 import styles from './InputGroup.module.css'
